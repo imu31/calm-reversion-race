@@ -40,6 +40,7 @@ def call(method, path, body=None):
             headers={
                 "Content-Type": "application/json",
                 "Authorization": f"Bearer {KEY}",
+                "User-Agent": "calm-reversion-bot/1.0",
             },
         )
         try:
